@@ -2,11 +2,15 @@
 
 ### Lead Mobile Software Engineer — 9 years building mobile & web at enterprise scale
 
-I lead mobile development for the US division at Allied Universal Electronic Monitoring, where I own the product roadmap and a cross-functional team spanning the US and UK. On the side I run **Franceschi Enterprises**, a software consultancy shipping production apps and sites for clients.
+I'm a mobile software engineer with 9 years of experience building apps for iOS, Android and the web, mostly in law enforcement and healthcare.
+
+Most of my recent work is leading mobile teams: owning the roadmap and releases, making architecture decisions, mentoring developers, and migrating legacy apps to current frameworks.
+
+Outside of work I design and build my own apps end to end, from the first wireframe to release, through **Franceschi Enterprises**.
 
 - 🛰️ Currently working on real-time GPS tracking and custom monitoring hardware
-- 🌱 Currently learning **AI & RAG** — diving into LLM engineering
-- 🛠️ I enjoy untangling complex technical challenges and building user-centric products
+- 🤖 AI is part of my daily workflow: I use coding agents to plan, build and review features, and I've built my own agents that review pull requests, run QA and write documentation
+- 🌱 Going deeper into **LLM engineering and RAG**
 - 🎮 Outside of code: 3D printing, gardening, gaming, and the outdoors
 
 ---
@@ -23,7 +27,7 @@ I lead mobile development for the US division at Allied Universal Electronic Mon
 ### Cloud, Data & DevOps
 [![Cloud](https://skillicons.dev/icons?i=azure,firebase,supabase,postgres,mysql,sqlite,mongodb,jenkins,git)](https://skillicons.dev)
 
-> **Primary mobile stack: Ionic + Capacitor, plus native iOS in Swift and SwiftUI.** Also working with Cordova, Xamarin/MAUI, StencilJS, Ionic AppFlow CI/CD, Sentry, PostHog, and Atlassian (Jira/Confluence).
+> **Cross-platform and native:** Ionic, Angular and Capacitor, .NET MAUI, native iOS in Swift and SwiftUI, and native Android in Kotlin. Also working with Cordova, Xamarin, StencilJS, Ionic AppFlow CI/CD, Sentry, PostHog, and Atlassian (Jira/Confluence).
 
 ---
 

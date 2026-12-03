@@ -1,6 +1,6 @@
 # Hi, I'm Noel Franceschi 👋
 
-### Lead Mobile Developer — 9 years building mobile & web at enterprise scale
+### Lead Mobile Software Engineer — 9 years building mobile & web at enterprise scale
 
 I lead mobile development for the US division at Allied Universal Electronic Monitoring, where I own the product roadmap and a cross-functional team spanning the US and UK. On the side I run **Franceschi Enterprises**, a software consultancy shipping production apps and sites for clients.
 
@@ -23,7 +23,7 @@ I lead mobile development for the US division at Allied Universal Electronic Mon
 ### Cloud, Data & DevOps
 [![Cloud](https://skillicons.dev/icons?i=azure,firebase,supabase,postgres,mysql,sqlite,mongodb,jenkins,git)](https://skillicons.dev)
 
-> **Primary mobile stack: Ionic + Capacitor.** Also working with Cordova, Xamarin/MAUI, StencilJS, Ionic AppFlow CI/CD, Sentry, PostHog, and Atlassian (Jira/Confluence).
+> **Primary mobile stack: Ionic + Capacitor, plus native iOS in Swift and SwiftUI.** Also working with Cordova, Xamarin/MAUI, StencilJS, Ionic AppFlow CI/CD, Sentry, PostHog, and Atlassian (Jira/Confluence).
 
 ---
 
@@ -73,6 +73,18 @@ Proprietary smartwatch hardware with a custom OS for 24/7 electronic monitoring 
 ## 🚀 Independent & Client Work
 
 > Built through Franceschi Enterprises.
+
+### [Cloudz](https://apps.apple.com/us/app/cloudz-what-do-you-see/id6839453764) — Cloud-spotting journal for iPhone & iPad
+
+`Swift` · `SwiftUI` · `SwiftData` · `PencilKit` · `CloudKit`
+
+A native iOS app for the shapes you see in clouds. Snap a cloud, trace what you see with a finger or Apple Pencil, and give it a name. Then invite family and friends to the same cloud and find out what they saw. Live on the App Store.
+
+- Shared clouds over CloudKit: everyone traces on their own device, and nobody sees the others' outlines until they've traced their own
+- Every line replays itself onto the sky; share a cloud as a picture, a short video, or a Live Photo
+- A journal by person, month, and time of day, synced through the user's own iCloud — no account, no data collected
+
+<img src="./assets/cloudz.png" alt="Cloudz" width="700" />
 
 ### [RepayCompass](https://repaycompass.com/) — Federal student loan repayment comparison tool
 
